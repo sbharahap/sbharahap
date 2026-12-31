@@ -2,7 +2,7 @@
 
 AI Engineer based in Surabaya, Indonesia. I build LLM applications, computer vision pipelines, and native iOS/macOS software that run either on AWS cloud infrastructure or offline on Apple Silicon.
 
-[Portfolio (sbharahap.my.id)](https://sbharahap.my.id) | [Apple & Vision Portfolio](https://sbharahap.my.id/applevision) | [LinkedIn](https://www.linkedin.com/in/sbharahap) | [Email](mailto:satriabaladewaharahap@gmail.com)
+[Portfolio (sbharahap.my.id)](https://sbharahap.my.id) | [LinkedIn](https://www.linkedin.com/in/sbharahap) | [Email](mailto:satriabaladewaharahap@gmail.com)
 
 ## Selected projects
 
